@@ -39,7 +39,7 @@ def main():
     try:
         while True:
             print("\n" + "="*50)
-            print("                  MacTool v0.2")
+            print("                  MacSuite v0.3")
             print("="*50)
             print("1.Show MacAddress Interface")
             print("2.Lookup MacAddress Vendor")
