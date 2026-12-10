@@ -1,12 +1,14 @@
 # MacSuite
 
-\<p align="center">   \<img src="assets/Logo.png" alt="MacSuite Banner" width="800"> \</p>
+![MacSuite Banner](assets/macsuite-banner.png)
 
-\<h3 align="center">One Suite. Multiple Network Tools.\</h3>
+**One Suite. Multiple Network Tools.**
 
-\<p align="center">   A lightweight Python CLI toolkit for MAC address and network interface utilities. \</p>
+A lightweight Python CLI toolkit for MAC address and network interface utilities.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python 3.10+">   \<img src="[https://img.shields.io/badge/Platform-Cross--platform-lightgrey?style=for-the-badge](https://img.shields.io/badge/Platform-Cross--platform-lightgrey?style=for-the-badge)" alt="Cross-platform">   \<img src="[https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)" alt="In Development"> \</p>
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Cross--platform-blue?style=flat-square)
+![Status](https://img.shields.io/badge/Status-In_Development-orange?style=flat-square)
 
 ---
 
@@ -14,25 +16,25 @@
 
 **MacSuite** is a Python-based command-line toolkit focused on MAC addresses and network interfaces.
 
-The project aims to bring useful network-related utilities together in one simple, modular, and easy-to-use CLI application.
+The goal is to bring useful network-related utilities together in one simple, modular, and easy-to-use CLI application.
 
-MacSuite is currently in its early development stage, with its initial features focused on inspecting local network interface MAC addresses and identifying MAC address vendors through OUI lookup.
+The project is currently in its early development stage, focusing on network interface inspection and MAC address vendor identification.
 
 ## Features
 
 - **Network Interface Viewer** — Displays MAC addresses associated with system network interfaces.
-- **MAC Vendor Lookup** — Identifies the vendor associated with a MAC address using OUI lookup.
-- **MAC Address Normalization** — Converts supported MAC address input formats into a standardized uppercase format.
+- **MAC Vendor Lookup** — Identifies vendors associated with MAC addresses using OUI lookup.
+- **MAC Address Normalization** — Converts supported MAC address formats into a standardized format.
 - **Interactive CLI** — Provides a simple menu-driven terminal interface.
-- **Modular Architecture** — Keeps application logic and utility modules separated.
+- **Modular Architecture** — Separates application logic into independent modules.
 
 ## Built With
 
-| Technology        | Purpose                                  |
-| ----------------- | ---------------------------------------- |
-| Python            | Core programming language                |
-| psutil            | Retrieving network interface information |
-| mac-vendor-lookup | MAC address vendor identification        |
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| psutil | Network interface information |
+| mac-vendor-lookup | MAC vendor identification |
 
 ## Project Structure
 
@@ -54,7 +56,6 @@ MacSuite/
 
 - Python 3.10 or newer
 - pip
-- Internet access may be required for vendor lookup, depending on the lookup library's database setup.
 
 ### Installation
 
@@ -98,19 +99,19 @@ python -m pip install -r requirements.txt
 
 ## Usage
 
-Run MacSuite from the project root directory:
+Run the application:
 
 ```bash
 python main.py
 ```
 
-The interactive menu currently provides these options:
+### Available Options
 
-| Option | Description                                        |
-| ------ | -------------------------------------------------- |
-| 1      | Display MAC addresses of system network interfaces |
-| 2      | Look up the vendor associated with a MAC address   |
-| 3      | Exit the application                               |
+| Option | Description |
+|---|---|
+| 1 | Display system network interface MAC addresses |
+| 2 | Look up a MAC address vendor |
+| 3 | Exit the application |
 
 ## Roadmap
 
@@ -118,19 +119,19 @@ MacSuite is an evolving project. Planned improvements include:
 
 - [ ] Additional MAC address utilities
 - [ ] More network interface inspection features
-- [ ] Improved error handling and input validation
+- [ ] Improved error handling and validation
 - [ ] Enhanced terminal interface
 - [ ] Unit testing
-- [ ] Further modularization and documentation
+- [ ] Further modularization
 
-*Planned features are not necessarily implemented yet.*
+*Roadmap items are planned features and may not be implemented yet.*
 
 ## Project Goals
 
-- Build practical networking utilities with Python.
-- Explore MAC addressing and network interface information.
+- Build practical networking utilities using Python.
+- Explore MAC addressing and network interfaces.
 - Understand the relationship between MAC addresses, OUIs, and hardware vendors.
-- Develop a modular and maintainable command-line toolkit.
+- Develop a maintainable and extensible CLI toolkit.
 
 ## Disclaimer
 
@@ -145,4 +146,4 @@ MacSuite is an educational networking utility. Vendor lookup results depend on t
 
 ---
 
-\<p align="center">   \<b>MacSuite\</b>\<br>   One Suite. Multiple Network Tools. 🚀 \</p>
+**MacSuite — One Suite. Multiple Network Tools.** 🚀
