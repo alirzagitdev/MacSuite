@@ -1,6 +1,6 @@
 # MacSuite
 
-![MacSuite Banner](assets/macsuite-banner.png)
+![MacSuite Banner](assets/Logo.png)
 
 **One Suite. Multiple Network Tools.**
 
